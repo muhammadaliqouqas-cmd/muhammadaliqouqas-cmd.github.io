@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.muhammadaliqouqas_cmd.twa",
+        "sha256_cert_fingerprints": ["C6:B6:1B:AE:B7:FC:81:06:F1:74:71:F3:D3:F7:01:25:66:91:FE:D9:CE:F7:63:C3:54:8F:75:EA:9B:E4:7E:AA"]
+      }
+    }]
